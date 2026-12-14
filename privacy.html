@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#122b35">
+  <meta name="description" content="How Compute Tycoon handles optional GameAnalytics, ads, purchases and game saves on Android and iOS, and how to request data deletion.">
+  <link rel="canonical" href="https://mightyjuke.github.io/data-center-typhoon-public/privacy.html">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Compute Tycoon — Privacy Policy and Data Deletion</title>
+  <style>
+    .wrap {max-width: 720px}
+    .site-header {flex-wrap: wrap}
+    .site-header > a:last-child, main a {color: var(--mint)}
+    main {padding-block: clamp(32px,5vw,56px) 64px; overflow-wrap: anywhere}
+    h1 {font-size: clamp(40px,6vw,64px)}
+    h2 {margin-top: 1.35em; font-size: clamp(26px,4vw,34px); line-height: 1.16}
+    main p {margin-top: 1em; max-width: none}
+    time {font-size: 16px; color: var(--muted)}
+    #delete-data {border-block: 1px solid var(--line); padding-block: 28px; margin-top: 32px}
+    #delete-data h2 {margin-top: 0; color: var(--gold)}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="./" aria-label="Compute Tycoon home"><img src="assets/icon.png" width="38" height="38" alt="">Compute Tycoon</a>
+    <a href="#delete-data">Request data deletion</a>
+  </header>
+  <main id="main" class="wrap">
+    <h1>Privacy policy</h1>
+    <p><time datetime="2026-12-14">Effective December 14, 2026</time></p>
+    <p>Kevin Mok (JukeDev Co.) provides Compute Tycoon, also known as Data Center Tycoon, on Android and iOS. This policy covers game saves, optional gameplay analytics, ads, purchases and support. Features vary by game version and platform.</p>
+
+    <section id="delete-data" aria-labelledby="deletion-heading">
+      <h2 id="deletion-heading">How to request data deletion</h2>
+      <p>Email <a href="mailto:kevinmokex@gmail.com?subject=Compute%20Tycoon%20data%20deletion">kevinmokex@gmail.com</a> with the subject “Compute Tycoon data deletion”. Tell us whether you play on Android or iOS, what you want deleted and when you played or contacted support. Please leave out passwords, payment details and unrelated personal information.</p>
+      <p>You can request deletion of your support correspondence and any gameplay analytics records we can link to your installation. We may need more information to verify your request. The game has no player accounts, so an email address alone cannot identify a random installation ID. If needed, we can ask GameAnalytics to help locate and delete identifiable records.</p>
+      <p>We remove records we can identify and verify unless we need to retain them for legal obligations, security or resolving disputes. We keep any necessary records only as long as that reason applies. We may retain aggregate statistics that no longer identify a player. Google and Apple handle requests about their own advertising and store records through their privacy controls.</p>
+    </section>
+
+    <h2 id="analytics">Gameplay analytics is optional</h2>
+    <p>Starting with version 2.0.10, you can choose to share gameplay data with GameAnalytics to help us understand where players get stuck and improve the game. The switch starts off. You can turn it on at the tutorial welcome screen or change it in Settings at any time. Your choice is separate from ad permissions and does not affect gameplay, rewards or purchases.</p>
+    <p>If you opt in, the game sends new activity to GameAnalytics over an encrypted connection. Reports include a random installation ID, session IDs and counts, timestamps, session length, game build, platform and major operating system version. They describe tutorial steps, facility progress, equipment, contracts, challenges, reputation, research points earned and spent, upgrades, interactions with rewards and ads, selected in-game products and purchase outcomes.</p>
+    <p>These reports exclude your name, email, full save, custom rack names, advertising ID, prices, transaction receipts and payment details. GameAnalytics uses your IP address to estimate your country, region and city. It keeps a shortened form of the address briefly for security. It processes analytics for us under our data processing agreement. See section 13 of the <a href="https://www.gameanalytics.com/trust/privacy-notice">GameAnalytics Privacy Notice</a>.</p>
+    <p>The game keeps a short diagnostic history in memory. It does not upload that history when you opt in. While sharing is on, a separate local file stores your choice, the random ID and up to 256 queued events plus a session end record. The game drops records older than three days when it loads this queue. That limit applies to queued events on your device. GameAnalytics retains delivered data under our data processing agreement.</p>
+    <p>Turning sharing off stops further gameplay analytics and removes the local analytics ID and queued events. Turning it on again creates a new ID. Resetting your facility leaves the sharing setting unchanged. Turning sharing off does not erase reports already delivered. To request deletion, follow the <a href="#delete-data">steps at the top of this page</a>.</p>
+
+    <h2>Game progress and settings</h2>
+    <p>You can play without creating an account. The game saves your facility, resources, research, contracts, rack names, settings, offline reports, rewards and purchase benefits on your device. Saved timestamps help calculate offline progress and prevent duplicate rewards. The game keeps a local backup to help recover from an interrupted or damaged save.</p>
+    <p>We do not run a server that stores your facility. On supported Apple devices, you can choose to back up your save to iCloud. Device backups may also include game data, depending on your settings. Manage cloud and device backups separately through your platform account.</p>
+
+    <h2>Advertising and privacy choices</h2>
+    <p>Compute Tycoon uses Google AdMob and Google’s User Messaging Platform to offer optional rewarded ads and manage ad privacy choices. You can progress without watching ads. Checking consent and preparing an ad can involve network requests before you choose to watch one, even when gameplay analytics is off.</p>
+    <p>Google and its advertising partners may collect and share IP addresses and approximate location, device and app identifiers, applicable account identifiers, app launches, taps, ad impressions and video views, crash logs and performance diagnostics. They use this information to deliver and measure ads, analyze performance, prevent fraud and keep services secure. Data is encrypted in transit.</p>
+    <p>On Android, Google’s ads service may use the advertising ID and app set ID. You can manage the advertising ID in Android settings. On iOS, the game asks for permission through Apple’s App Tracking Transparency prompt before accessing the advertising identifier (IDFA). If you decline, the IDFA is unavailable. Google’s publisher first-party ID feature is disabled on iOS.</p>
+    <p>Where required, a privacy message offers choices before ads are requested. When available, open Settings → About &amp; privacy → Ad privacy choices to revisit them. Refusing optional consent does not block ordinary play. Ad availability may change. The game does not request precise device location, contacts, camera, microphone or photo library access for gameplay.</p>
+    <p>See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps</a> and the Google Mobile Ads disclosures for <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Android</a> and <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">iOS</a>.</p>
+
+    <h2>Purchases and reviews</h2>
+    <p>Google Play or Apple’s App Store processes optional purchases. The game receives product information and purchase results to deliver benefits, handle pending transactions, restore eligible purchases and respond to refunds or revocations. It stores relevant benefit records locally. We do not receive your payment-card details or store password.</p>
+    <p>The Supporter Pack is a permanent purchase. Restoring eligible purchases checks the store’s records. Resetting your facility does not cancel a purchase or erase store transactions. The store manages payments, refunds and any ratings or reviews you choose to submit through its review prompt. A review you post may be public. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://www.apple.com/legal/privacy/en-ww/">Apple Privacy Policy</a>.</p>
+
+    <h2>Local data and retention</h2>
+    <p>Settings → Reset progress starts a new facility. To remove local game data, clear the app’s storage on Android or delete the app on iOS. Offloading an iOS app can leave its data on the device. Local data stays until it is replaced or removed. Manage any backups separately. A local reset does not delete records already held by service providers.</p>
+    <p>Google, Apple and GameAnalytics may process data in countries other than your own. Their linked notices describe their privacy practices, security and international transfers. Google and Apple apply their own retention policies to their services.</p>
+
+    <h2>Support and privacy rights</h2>
+    <p>If you email <a href="mailto:kevinmokex@gmail.com">kevinmokex@gmail.com</a>, we use your address, message and any device details or screenshots you send to respond and investigate. We retain correspondence as needed to handle your request and meet applicable recordkeeping obligations.</p>
+    <p>Depending on where you live, you may have rights to access, correct, delete or restrict use of personal information, object to processing or withdraw consent. Contact us at the address above to exercise your rights. You may also contact your local data protection authority.</p>
+
+    <h2>Children and families</h2>
+    <p>The game does not ask for your name, birth date or contact information to play. Parents and guardians can use device and store settings to manage purchases. If you believe a child sent us personal information, contact us so we can review and delete it where appropriate.</p>
+
+    <h2>This page and updates</h2>
+    <p>Visiting this page is separate from playing the game. GitHub Pages hosts this website under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. We will post updates here with a revised effective date. Where a change requires a new choice, we will use the applicable in-game or platform consent process.</p>
+  </main>
+  <footer class="site-footer wrap"><p>© 2026 Kevin Mok</p><div><a href="./">Compute Tycoon</a><a href="#main">Back to top</a></div></footer>
+</body>
+</html>

@@ -24,7 +24,7 @@ Use `https://mightyjuke.github.io/data-center-typhoon-public/` as the Marketing 
 
 ## Content
 
-The site links to the existing Medium privacy policy. It does not change the game's privacy disclosures. Screenshots and campus artwork are from the companion game repository. Outfit's license is included in `assets/OFL.txt`.
+The [privacy policy](privacy.html) includes the Google Play [data deletion instructions](https://mightyjuke.github.io/data-center-typhoon-public/privacy.html#delete-data). Keep the [in-game Medium copy](https://medium.com/@kevinmok/compute-tycoon-data-center-tycoon-privacy-policy-ca313c806670) in sync when the policy changes. Screenshots and campus artwork are from the companion game repository. Outfit's license is included in `assets/OFL.txt`.
 
 ### Version 2 imagery
 
